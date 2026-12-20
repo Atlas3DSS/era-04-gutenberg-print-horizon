@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "era-04-gutenberg-print-horizon"
 version = "0.1.0"
-description = "Era 04 (1450-1925 CE) Gutenberg Print Horizon: two-sided noise cone, 0.8B-to-monolith slide-bank router, and INT4/INT3 quantization dip-stick tied to Atlas3DSS/human-text-strata and Atlas3DSS/frm-tools."
+description = "Era 04 (1450-1925 CE) Gutenberg Print Horizon: two-sided noise cone, 0.8B-to-monolith slide-bank router, and INT4/INT3 quantization dip-stick tied to Atlas3DSS/platos-kaleidoscope and Atlas3DSS/frm-tools."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }

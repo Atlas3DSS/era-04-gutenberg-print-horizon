@@ -1,6 +1,6 @@
 # CENTAUR Protocol: Era 04 Gutenberg Cone, Router & Quantization Dip-Stick
 
-This mid-layer reference accompanies [README.md](README.md) and links directly to [Atlas3DSS/human-text-strata](https://github.com/Atlas3DSS/human-text-strata) and [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools).
+This mid-layer reference accompanies [README.md](README.md) and links directly to [Atlas3DSS/platos-kaleidoscope](https://github.com/Atlas3DSS/platos-kaleidoscope) and [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools).
 
 ## 1. Two-Sided Gutenberg Noise Cone (`E4_G1 PASS`, `36` Anchor Passages)
 
