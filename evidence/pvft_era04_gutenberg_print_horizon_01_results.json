@@ -1,0 +1,291 @@
+{
+  "study_id": "PVFT-ERA04-GUTENBERG-PRINT-HORIZON-01",
+  "prereg_sha256": "1ac68c9bca8a739260b2fd615292d94fc31e85bc9a958d7de582e52708fb41c2",
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "certifies_zero_unknowns": false,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "two_sided_gutenberg_noise_cone": {
+    "qwen35_0p8b": {
+      "left_cuneiform_lacuna_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.95908,
+          "top1": 1.0
+        },
+        "p30": {
+          "mean_cos": 0.90735,
+          "top1": 0.97222
+        },
+        "p45": {
+          "mean_cos": 0.84483,
+          "top1": 0.86111
+        },
+        "p60": {
+          "mean_cos": 0.78178,
+          "top1": 0.77778
+        }
+      },
+      "right_modern_bloat_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.99562,
+          "top1": 1.0
+        },
+        "p30": {
+          "mean_cos": 0.97875,
+          "top1": 0.97222
+        },
+        "p45": {
+          "mean_cos": 0.96221,
+          "top1": 0.97222
+        },
+        "p60": {
+          "mean_cos": 0.91934,
+          "top1": 0.80556
+        }
+      }
+    },
+    "llama3_3b": {
+      "left_cuneiform_lacuna_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.85729,
+          "top1": 0.97222
+        },
+        "p30": {
+          "mean_cos": 0.76062,
+          "top1": 0.69444
+        },
+        "p45": {
+          "mean_cos": 0.67295,
+          "top1": 0.47222
+        },
+        "p60": {
+          "mean_cos": 0.61049,
+          "top1": 0.36111
+        }
+      },
+      "right_modern_bloat_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.98961,
+          "top1": 1.0
+        },
+        "p30": {
+          "mean_cos": 0.94707,
+          "top1": 1.0
+        },
+        "p45": {
+          "mean_cos": 0.90898,
+          "top1": 0.97222
+        },
+        "p60": {
+          "mean_cos": 0.81452,
+          "top1": 0.61111
+        }
+      }
+    },
+    "qwen35_4b": {
+      "left_cuneiform_lacuna_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.93233,
+          "top1": 1.0
+        },
+        "p30": {
+          "mean_cos": 0.86753,
+          "top1": 0.97222
+        },
+        "p45": {
+          "mean_cos": 0.79479,
+          "top1": 0.88889
+        },
+        "p60": {
+          "mean_cos": 0.72743,
+          "top1": 0.72222
+        }
+      },
+      "right_modern_bloat_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.99416,
+          "top1": 1.0
+        },
+        "p30": {
+          "mean_cos": 0.96802,
+          "top1": 1.0
+        },
+        "p45": {
+          "mean_cos": 0.94708,
+          "top1": 1.0
+        },
+        "p60": {
+          "mean_cos": 0.88922,
+          "top1": 0.83333
+        }
+      }
+    },
+    "qwen25_7b": {
+      "left_cuneiform_lacuna_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.95559,
+          "top1": 1.0
+        },
+        "p30": {
+          "mean_cos": 0.91814,
+          "top1": 0.97222
+        },
+        "p45": {
+          "mean_cos": 0.87657,
+          "top1": 0.86111
+        },
+        "p60": {
+          "mean_cos": 0.8318,
+          "top1": 0.66667
+        }
+      },
+      "right_modern_bloat_wing": {
+        "p00": {
+          "mean_cos": 1.0,
+          "top1": 1.0
+        },
+        "p15": {
+          "mean_cos": 0.99647,
+          "top1": 1.0
+        },
+        "p30": {
+          "mean_cos": 0.98329,
+          "top1": 1.0
+        },
+        "p45": {
+          "mean_cos": 0.97096,
+          "top1": 0.97222
+        },
+        "p60": {
+          "mean_cos": 0.93747,
+          "top1": 0.88889
+        }
+      }
+    }
+  },
+  "microkernel_to_monolith_slide_bank_router": {
+    "16": {
+      "core_int4_kb": 0.156,
+      "mean_acc": 0.51449,
+      "by_monolith": {
+        "0p8b->llama3_3b": 0.63043,
+        "0p8b->qwen35_4b": 0.6087,
+        "0p8b->qwen25_7b": 0.30435
+      }
+    },
+    "32": {
+      "core_int4_kb": 0.562,
+      "mean_acc": 0.51449,
+      "by_monolith": {
+        "0p8b->llama3_3b": 0.63043,
+        "0p8b->qwen35_4b": 0.6087,
+        "0p8b->qwen25_7b": 0.30435
+      }
+    },
+    "48": {
+      "core_int4_kb": 1.219,
+      "mean_acc": 0.51449,
+      "by_monolith": {
+        "0p8b->llama3_3b": 0.63043,
+        "0p8b->qwen35_4b": 0.6087,
+        "0p8b->qwen25_7b": 0.30435
+      }
+    },
+    "64": {
+      "core_int4_kb": 2.125,
+      "mean_acc": 0.51449,
+      "by_monolith": {
+        "0p8b->llama3_3b": 0.63043,
+        "0p8b->qwen35_4b": 0.6087,
+        "0p8b->qwen25_7b": 0.30435
+      }
+    }
+  },
+  "matched_N36_kaleidoscope_vs_single_era_transfer": {
+    "single_era_scores": {
+      "only_e1_bronze": 0.24444,
+      "only_e2_odyssey_butler_chapman_pope": 0.16111,
+      "only_e3_bible_kjv_douay": 0.09444
+    },
+    "single_era_mean": 0.16666,
+    "kaleidoscope_multiera_score": 0.26944,
+    "delta_gain": 0.10278
+  },
+  "era_quantization_sensitivity_dipstick": {
+    "llama3_3b": {
+      "int4_mlp_cos_distortion": {
+        "era01_cuneiform_bronze": 0.060195,
+        "era02_odyssey_chapman1616_verse": 0.07364,
+        "era02_odyssey_butler1900_prose": 0.073983,
+        "era02_tao_classical_zh": 0.072955,
+        "era03_bible_vulgate_latin": 0.081477,
+        "era03_bible_kjv1611": 0.247774,
+        "era03_quran_sale1734": 0.089159
+      },
+      "int3_mlp_cos_distortion": {
+        "era01_cuneiform_bronze": 0.40217,
+        "era02_odyssey_chapman1616_verse": 0.471392,
+        "era02_odyssey_butler1900_prose": 0.447697,
+        "era02_tao_classical_zh": 0.37637,
+        "era03_bible_vulgate_latin": 0.549096,
+        "era03_bible_kjv1611": 0.611724,
+        "era03_quran_sale1734": 0.394711
+      }
+    },
+    "qwen35_4b": {
+      "int4_mlp_cos_distortion": {
+        "era01_cuneiform_bronze": 0.023683,
+        "era02_odyssey_chapman1616_verse": 0.028346,
+        "era02_odyssey_butler1900_prose": 0.02764,
+        "era02_tao_classical_zh": 0.04681,
+        "era03_bible_vulgate_latin": 0.033373,
+        "era03_bible_kjv1611": 0.054974,
+        "era03_quran_sale1734": 0.028582
+      },
+      "int3_mlp_cos_distortion": {
+        "era01_cuneiform_bronze": 0.122809,
+        "era02_odyssey_chapman1616_verse": 0.139734,
+        "era02_odyssey_butler1900_prose": 0.13555,
+        "era02_tao_classical_zh": 0.241786,
+        "era03_bible_vulgate_latin": 0.175945,
+        "era03_bible_kjv1611": 0.212776,
+        "era03_quran_sale1734": 0.121251
+      }
+    }
+  },
+  "verdicts": {
+    "E4_G1_two_sided_gutenberg_cone_monotonic": "PASS",
+    "E4_G2_slide_bank_era_routing_0p8b_to_monolith": "FLOP",
+    "E4_G3_kaleidoscope_bank_beats_single_era_transfer": "PASS"
+  },
+  "n_pass": 2,
+  "n_total": 3,
+  "elapsed_s": 148.24
+}

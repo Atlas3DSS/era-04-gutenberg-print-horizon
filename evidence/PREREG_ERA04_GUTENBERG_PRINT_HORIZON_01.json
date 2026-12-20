@@ -1,0 +1,21 @@
+{
+  "study_id": "PVFT-ERA04-GUTENBERG-PRINT-HORIZON-01",
+  "era": "Era 04: Gutenberg Print Horizon (1450 CE - 1925 CE) & Two-Sided Noise Cone",
+  "version": "1.0",
+  "frozen_utc": "2026-12-20T23:06:00Z",
+  "certifies_zero_unknowns": false,
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "cutoff_rule": "Center anchor = pre-1925 orthogonal print witnesses; left wing = deterministic physical lacuna drop; right wing = synthetic lexical bloat sweep (zero external modern celebrity/post-1970 text).",
+  "models": [
+    "Qwen/Qwen3.5-0.8B",
+    "NousResearch/DeepHermes-3-Llama-3-3B-Preview",
+    "Qwen/Qwen3.5-4B",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "gates": {
+    "E4_G1_two_sided_gutenberg_cone_monotonic": "Both left cuneiform-lacuna wing and right rhetorical-bloat wing reduce cosine monotonically across p in {0,0.15,0.30,0.45,0.60} on 4/4 models",
+    "E4_G2_slide_bank_era_routing_0p8b_to_monolith": "0.8B micro-kernel -> 3B/4B/7B monolith k=64 (2.125 KB INT4) slide-bank router hits >= 85% mean held-out era-bank classification accuracy",
+    "E4_G3_kaleidoscope_bank_beats_single_era_transfer": "Matched-N=36 cross-era Kaleidoscope multi-bank calibration strictly beats mean single-era calibration on held-out unseen era (Quran+Diamond+Vedanta) k=32 (0.562 KB INT4) 12-pair cross-model retrieval"
+  },
+  "seed": 20261220
+}
