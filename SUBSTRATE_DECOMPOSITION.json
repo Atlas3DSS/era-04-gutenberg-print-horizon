@@ -1,0 +1,96 @@
+{
+  "schema": "atlas_phase2_substrate_decomposition/v1",
+  "certifies_zero_unknowns": false,
+  "repo": "era-04-gutenberg-print-horizon",
+  "t1_commit_sha": "486cc97871bb6d73bd09400e0b88a3f5b71c7a96",
+  "status": "ALREADY_MINIMAL_ATOMIC",
+  "already_minimal_atomic_evidence": {
+    "reason": "Pure Python 3.10+ standard-library two-sided noise-cone ratio evaluator and evidence auditor (38 LOC core, 28 LOC CLI, 0 third-party dependencies, 0 T3 neural weights, 0 AST duplicates). cone_asymmetry_ratio is two scalar subtractions and one guarded division; verify_era04_evidence is a single SHA-256 PREREG pin check. Already at its minimal T0/T2 atomic floor (Rissanen MDL / Sutton Bitter Lesson).",
+    "crap_scan_fail_count": 0,
+    "crap_scan_warn_count": 0,
+    "files_scanned": 14,
+    "native_tests_verified": "2/2 PASS in 0.004 s (stdlib unittest, -W error)",
+    "sha256sums_verified": true
+  },
+  "measurement_host": {
+    "cpu": "AMD Ryzen 9 5900XT 16-Core Processor",
+    "runtime": "CPython 3.12.3 (stdlib-only, CPU-only, 0 GPU)"
+  },
+  "sealed_0444_files_untouched": [],
+  "summary": {
+    "tier_distribution": {
+      "T0_VL_EXACT": [
+        "era04_gutenberg/__init__.py",
+        "era04_gutenberg/core.py::verify_era04_evidence",
+        "tests/test_era04_gutenberg.py::TestEra04Gutenberg.test_cone_asymmetry_ratio",
+        "tests/test_era04_gutenberg.py::TestEra04Gutenberg.test_evidence_cli_and_pep257",
+        "evidence/PREREG_ERA04_GUTENBERG_PRINT_HORIZON_01.json",
+        "evidence/pvft_era04_gutenberg_print_horizon_01_results.json",
+        "SHA256SUMS.txt"
+      ],
+      "T1_NGRAM_LUT": [],
+      "T2_LOW_LEVEL_KERNEL": [
+        "era04_gutenberg/core.py::cone_asymmetry_ratio",
+        "era04_gutenberg/cli.py::main"
+      ],
+      "T3_MINIMAL_NEURAL_RESIDUAL": []
+    },
+    "neural_residual_toggle_off_parity": "0.0 (zero executable T3 neural code in repository; bundled evidence JSON records historical read-only extraction outputs)"
+  },
+  "modules": [
+    {
+      "module": "era04_gutenberg/__init__.py",
+      "tier": "T0_VL_EXACT",
+      "functions": [],
+      "notes": "Static public re-export manifest."
+    },
+    {
+      "module": "era04_gutenberg/core.py",
+      "tier": "T2_LOW_LEVEL_KERNEL",
+      "functions": [
+        {
+          "name": "cone_asymmetry_ratio",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "O(1) two scalar subtractions + guarded division (pure stdlib)",
+          "kill_predicate": "Falsified if left_drop, right_drop, or right_over_left_ratio disagrees with (1-right)/(1-left)."
+        },
+        {
+          "name": "verify_era04_evidence",
+          "tier": "T0_VL_EXACT",
+          "cost": "O(bytes) SHA-256 PREREG pin check + certifies_zero_unknowns=False invariant",
+          "kill_predicate": "Falsified on any 1-bit PREREG SHA-256 mismatch or certifies_zero_unknowns != False."
+        }
+      ]
+    },
+    {
+      "module": "era04_gutenberg/cli.py",
+      "tier": "T2_LOW_LEVEL_KERNEL",
+      "functions": [
+        {
+          "name": "main",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Pure-stdlib argparse CLI dispatcher",
+          "kill_predicate": "Falsified if audit-evidence returns non-zero."
+        }
+      ]
+    },
+    {
+      "module": "tests/test_era04_gutenberg.py",
+      "tier": "T0_VL_EXACT",
+      "functions": [
+        {
+          "name": "TestEra04Gutenberg.test_cone_asymmetry_ratio",
+          "tier": "T0_VL_EXACT",
+          "cost": "Deterministic cone ratio assertion (<1 ms)",
+          "kill_predicate": "Falsified on any unittest assertion failure."
+        },
+        {
+          "name": "TestEra04Gutenberg.test_evidence_cli_and_pep257",
+          "tier": "T0_VL_EXACT",
+          "cost": "PREREG SHA, CLI, home-leak, and PEP-257 AST check (~3 ms)",
+          "kill_predicate": "Falsified on SHA mismatch, home-path leak, or missing docstring."
+        }
+      ]
+    }
+  ]
+}
