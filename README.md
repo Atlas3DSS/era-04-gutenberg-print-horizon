@@ -16,7 +16,9 @@ Pre-registered live-silicon study (`PVFT-ERA04-GUTENBERG-PRINT-HORIZON-01`, `2/3
 
 ## Target System & Reproduce
 
-POSIX, Linux, macOS, or Windows with Python `3.10+`, CPU-only, stdlib-only.
+Offline verifier runs on POSIX, Linux, macOS, or Windows with Python `3.10+`, CPU-only, stdlib-only.
+
+- **Original GPU Extraction Hardware & Settings (`evidence/pvft_era04_gutenberg_print_horizon_01_results.json`):** `Tesla V100-PCIE-32GB` (`32 GiB` VRAM, SM70, `torch.backends.cudnn.enabled=False`), `torch.float16`, sequential single-model loading (`~1.6 / 6.4 / 8.0 / 15.2 GB` nominal FP16 weights; inference-only extraction, with temporary MLP fake-quant weights restored after probe). Embeddings: penultimate layer `hidden_states[-2]` (cast to `float32`), attention-mask-weighted mean pooling, L2 row normalization, `max_length=192`, `padding=True`, `truncation=True`, `batch_size=16`, `use_cache=False`. MLP fake-quant dip-stick: symmetric per-output-channel row-wise (`dim=-1`, full row group, `qmax=7` INT4 / `qmax=3` INT3) across `down_proj`, `up_proj`, and `gate_proj` (`N=12` passages/stratum). Joint 4-era x 4-model wall time: **`elapsed_s = 148.24 s`** (peak GPU VRAM and peak host RAM were not logged in the original run).
 
 ```bash
 sha256sum --strict -c SHA256SUMS.txt
